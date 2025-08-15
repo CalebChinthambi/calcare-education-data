@@ -1,24 +1,128 @@
 [
-    { "id": 1, "name": "Head", "image": "https://picsum.photos/200?random=1", "video": "https://www.youtube.com/watch?v=c-S7SHeHfrs" },
-    { "id": 2, "name": "Neck", "image": "https://picsum.photos/200?random=2", "video": "https://www.youtube.com/watch?v=c-S7SHeHfrs" },
-    { "id": 3, "name": "Shoulder", "image": "https://picsum.photos/200?random=3", "video": "https://www.youtube.com/watch?v=c-S7SHeHfrs" },
-    { "id": 4, "name": "Elbow", "image": "https://picsum.photos/200?random=4", "video": "https://www.youtube.com/watch?v=c-S7SHeHfrs" },
-    { "id": 5, "name": "Wrist", "image": "https://picsum.photos/200?random=5", "video": "https://www.youtube.com/watch?v=c-S7SHeHfrs" },
-    { "id": 6, "name": "Hand", "image": "https://picsum.photos/200?random=6", "video": "https://www.youtube.com/watch?v=c-S7SHeHfrs" },
-    { "id": 7, "name": "Fingers", "image": "https://picsum.photos/200?random=7", "video": "https://www.youtube.com/watch?v=c-S7SHeHfrs" },
-    { "id": 8, "name": "Chest", "image": "https://picsum.photos/200?random=8", "video": "https://www.youtube.com/watch?v=c-S7SHeHfrs" },
-    { "id": 9, "name": "Abdomen", "image": "https://picsum.photos/200?random=9", "video": "https://www.youtube.com/watch?v=c-S7SHeHfrs" },
-    { "id": 10, "name": "Back", "image": "https://picsum.photos/200?random=10", "video": "https://www.youtube.com/watch?v=c-S7SHeHfrs" },
-    { "id": 11, "name": "Hip", "image": "https://picsum.photos/200?random=11", "video": "https://www.youtube.com/watch?v=c-S7SHeHfrs" },
-    { "id": 12, "name": "Knee", "image": "https://picsum.photos/200?random=12", "video": "https://www.youtube.com/watch?v=c-S7SHeHfrs" },
-    { "id": 13, "name": "Ankle", "image": "https://picsum.photos/200?random=13", "video": "https://www.youtube.com/watch?v=c-S7SHeHfrs" },
-    { "id": 14, "name": "Foot", "image": "https://picsum.photos/200?random=14", "video": "https://www.youtube.com/watch?v=c-S7SHeHfrs" },
-    { "id": 15, "name": "Toes", "image": "https://picsum.photos/200?random=15", "video": "https://www.youtube.com/watch?v=c-S7SHeHfrs" },
-    { "id": 16, "name": "Eyes", "image": "https://picsum.photos/200?random=16", "video": "https://www.youtube.com/watch?v=c-S7SHeHfrs" },
-    { "id": 17, "name": "Ears", "image": "https://picsum.photos/200?random=17", "video": "https://www.youtube.com/watch?v=c-S7SHeHfrs" },
-    { "id": 18, "name": "Nose", "image": "https://picsum.photos/200?random=18", "video": "https://www.youtube.com/watch?v=c-S7SHeHfrs" },
-    { "id": 19, "name": "Mouth", "image": "https://picsum.photos/200?random=19", "video": "https://www.youtube.com/watch?v=c-S7SHeHfrs" },
-    { "id": 20, "name": "Teeth", "image": "https://picsum.photos/200?random=20", "video": "https://www.youtube.com/watch?v=c-S7SHeHfrs" },
-    { "id": 21, "name": "Tongue", "image": "https://picsum.photos/200?random=21", "video": "https://www.youtube.com/watch?v=c-S7SHeHfrs" }
-  ]
-  
+  {
+    "id": 1,
+    "name": "Skull",
+    "image": "https://smart.servier.com/smart_image/smart-skull/",
+    "video": "https://www.youtube.com/embed/c-S7SHeHfrs"
+  },
+  {
+    "id": 2,
+    "name": "Mandible",
+    "image": "https://smart.servier.com/smart_image/smart-mandible/",
+    "video": "https://www.youtube.com/embed/c-S7SHeHfrs"
+  },
+  {
+    "id": 3,
+    "name": "Maxilla",
+    "image": "https://smart.servier.com/smart_image/smart-maxilla/",
+    "video": "https://www.youtube.com/embed/c-S7SHeHfrs"
+  },
+  {
+    "id": 4,
+    "name": "Clavicle",
+    "image": "https://smart.servier.com/smart_image/smart-clavicle/",
+    "video": "https://www.youtube.com/embed/c-S7SHeHfrs"
+  },
+  {
+    "id": 5,
+    "name": "Scapula",
+    "image": "https://smart.servier.com/smart_image/smart-scapula/",
+    "video": "https://www.youtube.com/embed/c-S7SHeHfrs"
+  },
+  {
+    "id": 6,
+    "name": "Humerus",
+    "image": "https://smart.servier.com/smart_image/smart-humerus/",
+    "video": "https://www.youtube.com/embed/c-S7SHeHfrs"
+  },
+  {
+    "id": 7,
+    "name": "Radius",
+    "image": "https://smart.servier.com/smart_image/smart-radius/",
+    "video": "https://www.youtube.com/embed/c-S7SHeHfrs"
+  },
+  {
+    "id": 8,
+    "name": "Ulna",
+    "image": "https://smart.servier.com/smart_image/smart-ulna/",
+    "video": "https://www.youtube.com/embed/c-S7SHeHfrs"
+  },
+  {
+    "id": 9,
+    "name": "Pelvis",
+    "image": "https://smart.servier.com/smart_image/smart-pelvis/",
+    "video": "https://www.youtube.com/embed/c-S7SHeHfrs"
+  },
+  {
+    "id": 10,
+    "name": "Femur",
+    "image": "https://smart.servier.com/smart_image/smart-femur/",
+    "video": "https://www.youtube.com/embed/c-S7SHeHfrs"
+  },
+  {
+    "id": 11,
+    "name": "Patella",
+    "image": "https://smart.servier.com/smart_image/smart-patella/",
+    "video": "https://www.youtube.com/embed/c-S7SHeHfrs"
+  },
+  {
+    "id": 12,
+    "name": "Tibia",
+    "image": "https://smart.servier.com/smart_image/smart-tibia/",
+    "video": "https://www.youtube.com/embed/c-S7SHeHfrs"
+  },
+  {
+    "id": 13,
+    "name": "Fibula",
+    "image": "https://smart.servier.com/smart_image/smart-fibula/",
+    "video": "https://www.youtube.com/embed/c-S7SHeHfrs"
+  },
+  {
+    "id": 14,
+    "name": "Sternum",
+    "image": "https://smart.servier.com/smart_image/smart-sternum/",
+    "video": "https://www.youtube.com/embed/c-S7SHeHfrs"
+  },
+  {
+    "id": 15,
+    "name": "Ribs",
+    "image": "https://smart.servier.com/smart_image/smart-ribs/",
+    "video": "https://www.youtube.com/embed/c-S7SHeHfrs"
+  },
+  {
+    "id": 16,
+    "name": "Vertebrae",
+    "image": "https://smart.servier.com/smart_image/smart-vertebrae/",
+    "video": "https://www.youtube.com/embed/c-S7SHeHfrs"
+  },
+  {
+    "id": 17,
+    "name": "Scaphoid",
+    "image": "https://smart.servier.com/smart_image/smart-scaphoid/",
+    "video": "https://www.youtube.com/embed/c-S7SHeHfrs"
+  },
+  {
+    "id": 18,
+    "name": "Lunate",
+    "image": "https://smart.servier.com/smart_image/smart-lunate/",
+    "video": "https://www.youtube.com/embed/c-S7SHeHfrs"
+  },
+  {
+    "id": 19,
+    "name": "Trapezium",
+    "image": "https://smart.servier.com/smart_image/smart-trapezium/",
+    "video": "https://www.youtube.com/embed/c-S7SHeHfrs"
+  },
+  {
+    "id": 20,
+    "name": "Capitate",
+    "image": "https://smart.servier.com/smart_image/smart-capitate/",
+    "video": "https://www.youtube.com/embed/c-S7SHeHfrs"
+  },
+  {
+    "id": 21,
+    "name": "Hamate",
+    "image": "https://smart.servier.com/smart_image/smart-hamate/",
+    "video": "https://www.youtube.com/embed/c-S7SHeHfrs"
+  }
+]
